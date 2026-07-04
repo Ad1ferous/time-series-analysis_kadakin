@@ -1,5 +1,7 @@
 # Отчёт по анализу временных рядов: прогнозирование растворённого кислорода
 
+[![Поддержать рублём ->](https://img.shields.io/badge/₽-Поддержать_через_ЮMoney-8B3FFC?logo=yandex)](https://yoomoney.ru/fundraise/1IQJ4619TEB.260705)
+
 ## 1. Описание временного ряда
 
 **Источник данных:** Brisbane Water Quality Monitoring Dataset (https://www.kaggle.com/datasets/downshift/water-quality-monitoring-dataset).  
